@@ -1,4 +1,4 @@
-﻿/**
+/**
  * DEEPEN NEHRA PORTFOLIO
  * Lenis-Inspired Dark Editorial Design
  * Smooth Scroll: Lenis | Cursor: Custom Ring | Animations: IntersectionObserver
@@ -70,7 +70,7 @@ document.addEventListener('DOMContentLoaded', () => {
       requestAnimationFrame(animateRing);
     })();
 
-    const hoverTargets = 'a, button, .project-card, .skill-card, .figma-item, .stat-card, input, textarea';
+    const hoverTargets = 'a, button, .project-card, .honor-card, .skill-card, .figma-item, .stat-card, input, textarea';
     document.querySelectorAll(hoverTargets).forEach(el => {
       el.addEventListener('mouseenter', () => cursorRing.classList.add('hovering'));
       el.addEventListener('mouseleave', () => cursorRing.classList.remove('hovering'));
